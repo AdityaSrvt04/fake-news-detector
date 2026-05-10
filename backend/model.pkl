@@ -1,0 +1,1 @@
+# Placeholder for a trained fake news prediction model. Replace this file with your own ML model as needed.

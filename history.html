@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History | NewsGuard AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page history-page">
+    <header class="topbar">
+      <div class="brand">NewsGuard AI</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="detector.html">Detector</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <div class="actions">
+        <select id="language-select" aria-label="Language selector"></select>
+        <button id="theme-toggle">Dark</button>
+      </div>
+    </header>
+
+    <main class="content-block">
+      <section class="section-header">
+        <div>
+          <h1 id="history-title">Search History</h1>
+          <p id="history-desc">Review and manage all verification requests.</p>
+        </div>
+        <div class="history-actions">
+          <button class="btn btn-secondary" id="delete-history">Delete All</button>
+          <select id="filter-status">
+            <option value="all">All Results</option>
+            <option value="true">True News</option>
+            <option value="fake">Fake News</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="history-table-wrap">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Date & Time</th>
+              <th>Input</th>
+              <th>Result</th>
+              <th>Confidence</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="history-list">
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p id="footer-copy">© 2026 NewsGuard AI</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

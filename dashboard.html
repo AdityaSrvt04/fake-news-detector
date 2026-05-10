@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | NewsGuard AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="page dashboard-page">
+    <header class="topbar">
+      <div class="brand">NewsGuard AI</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="detector.html">Detector</a>
+        <a href="history.html">History</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div class="actions">
+        <select id="language-select" aria-label="Language selector"></select>
+        <button id="theme-toggle">Dark</button>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="dashboard-header">
+        <div>
+          <h1 id="dashboard-title">Verification Dashboard</h1>
+          <p id="dashboard-desc">Review recent activity, authenticity metrics, and credibility trends.</p>
+        </div>
+        <div class="time-card">
+          <p id="dashboard-date">Date</p>
+          <p id="dashboard-time">Time</p>
+        </div>
+      </section>
+
+      <section class="dashboard-cards grid-4">
+        <article>
+          <h2 id="card-total">0</h2>
+          <p id="card-total-label">Total Searches</p>
+        </article>
+        <article>
+          <h2 id="card-true">0</h2>
+          <p id="card-true-label">True News</p>
+        </article>
+        <article>
+          <h2 id="card-fake">0</h2>
+          <p id="card-fake-label">Fake News</p>
+        </article>
+        <article>
+          <h2 id="card-score">0%</h2>
+          <p id="card-score-label">Average Credibility</p>
+        </article>
+      </section>
+
+      <section class="charts grid-2">
+        <div class="chart-card">
+          <h3 id="chart-1-title">Verification Breakdown</h3>
+          <canvas id="pieChart"></canvas>
+        </div>
+        <div class="chart-card">
+          <h3 id="chart-2-title">Search Activity</h3>
+          <canvas id="lineChart"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p id="footer-copy">© 2026 NewsGuard AI</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

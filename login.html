@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | NewsGuard AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page auth-page">
+    <header class="topbar">
+      <div class="brand">NewsGuard AI</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="signup.html">Signup</a>
+        <a href="detector.html">Detector</a>
+      </nav>
+      <div class="actions">
+        <select id="language-select" aria-label="Language selector"></select>
+        <button id="theme-toggle">Dark</button>
+      </div>
+    </header>
+    <main class="auth-card">
+      <h1 id="login-title">Login to Your Account</h1>
+      <p id="login-desc">Secure access with email or Google Sign-In.</p>
+      <form id="login-form">
+        <label for="login-email" id="label-email">Email</label>
+        <input type="email" id="login-email" required placeholder="you@example.com" />
+        <label for="login-password" id="label-password">Password</label>
+        <input type="password" id="login-password" required placeholder="••••••••" />
+        <button type="submit" class="btn btn-primary" id="login-button">Login</button>
+        <button type="button" class="btn btn-alt" id="google-login">Sign in with Google</button>
+      </form>
+      <p class="alt-text" id="signup-link">Don’t have an account? <a href="signup.html">Signup now</a>.</p>
+    </main>
+    <footer class="footer">
+      <p id="footer-copy">© 2026 NewsGuard AI</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

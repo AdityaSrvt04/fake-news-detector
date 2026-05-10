@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detector | NewsGuard AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="page detector-page">
+    <header class="topbar">
+      <div class="brand">NewsGuard AI</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <div class="actions">
+        <select id="language-select" aria-label="Language selector"></select>
+        <button id="theme-toggle">Dark</button>
+      </div>
+    </header>
+
+    <main class="detector-grid">
+      <section class="detector-panel">
+        <h1 id="detector-title">Fake News Detection</h1>
+        <p id="detector-desc">Analyze text, website links, image uploads, video uploads, and image URLs.</p>
+
+        <form id="detector-form">
+          <label for="input-type" id="label-input-type">Select Input Type</label>
+          <select id="input-type" required>
+            <option value="text">Text</option>
+            <option value="link">Article URL</option>
+            <option value="image-upload">Upload Image</option>
+            <option value="image-url">Image URL</option>
+            <option value="video-upload">Upload Video</option>
+          </select>
+
+          <div class="input-group" id="text-input-group">
+            <label id="label-news-text">News Text</label>
+            <textarea id="news-text" placeholder="Paste the news article or statement here"></textarea>
+          </div>
+
+          <div class="input-group hidden" id="link-input-group">
+            <label id="label-news-link">News Website URL</label>
+            <input type="url" id="news-link" placeholder="https://example.com/article" />
+          </div>
+
+          <div class="input-group hidden" id="image-upload-group">
+            <label id="label-image-upload">Upload Image</label>
+            <input type="file" id="image-upload" accept="image/*" />
+            <img id="image-preview" class="preview" alt="Image preview" />
+          </div>
+
+          <div class="input-group hidden" id="image-url-group">
+            <label id="label-image-url">Image URL</label>
+            <input type="url" id="image-url" placeholder="https://example.com/photo.jpg" />
+            <img id="image-url-preview" class="preview" alt="Image URL preview" />
+          </div>
+
+          <div class="input-group hidden" id="video-upload-group">
+            <label id="label-video-upload">Upload Video</label>
+            <input type="file" id="video-upload" accept="video/*" />
+            <video id="video-preview" class="preview" controls></video>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="detect-button">Verify Now</button>
+        </form>
+      </section>
+
+      <section class="detector-results">
+        <div class="status-card">
+          <h2 id="result-status">Awaiting verification</h2>
+          <p id="result-summary">Provide news text, link, or media to begin analysis.</p>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric">
+            <h3 id="auth-score">0%</h3>
+            <p id="auth-label">Authenticity Score</p>
+          </div>
+          <div class="metric">
+            <h3 id="credibility-score">0%</h3>
+            <p id="credibility-label">Credibility Percentage</p>
+          </div>
+          <div class="metric">
+            <h3 id="verify-status">Status</h3>
+            <p id="verify-label">Verification result</p>
+          </div>
+        </div>
+        <div class="history-panel">
+          <h3 id="search-timestamp-title">Search Timestamp</h3>
+          <p id="search-timestamp">--</p>
+          <button class="btn btn-secondary" id="save-report">Download PDF Report</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p id="footer-copy">© 2026 NewsGuard AI</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

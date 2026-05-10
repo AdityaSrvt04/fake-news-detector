@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Fake News Detector</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="page" id="home-page">
+    <header class="topbar">
+      <div class="brand">NewsGuard AI</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="detector.html">Detector</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="history.html">History</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="actions">
+        <select id="language-select" aria-label="Language selector"></select>
+        <button id="theme-toggle">Dark</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">AI-Driven Verification</p>
+        <h1 id="hero-title">Detect Fake News Across Text, Links, Images & Video</h1>
+        <p id="hero-desc">Trust the news you read with multilingual verification, real-time credibility scoring, and full search history.</p>
+        <div class="hero-cta">
+          <a href="detector.html" class="btn btn-primary" id="hero-action">Start Detecting</a>
+          <a href="dashboard.html" class="btn btn-secondary" id="hero-dashboard">View Dashboard</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="media-card">
+          <div class="media-preview">
+            <span>Live credibility meter</span>
+            <div class="meter"><div class="meter-fill" id="home-meter"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features grid-3">
+      <article>
+        <h2 id="feature-1-title">Multi-Language AI</h2>
+        <p id="feature-1-desc">Translate interface instantly across English, Hindi, French, Spanish, German and Arabic.</p>
+      </article>
+      <article>
+        <h2 id="feature-2-title">Media Analysis</h2>
+        <p id="feature-2-desc">Upload images, video, or provide article links for a comprehensive authenticity check.</p>
+      </article>
+      <article>
+        <h2 id="feature-3-title">History & Reports</h2>
+        <p id="feature-3-desc">Store search timestamps, confidence, and download PDF reports for every result.</p>
+      </article>
+    </section>
+
+    <section class="statistics">
+      <div class="stat-card">
+        <span id="stat-searches">0</span>
+        <p id="stat-searches-label">Total Searches</p>
+      </div>
+      <div class="stat-card">
+        <span id="stat-true">0</span>
+        <p id="stat-true-label">True News</p>
+      </div>
+      <div class="stat-card">
+        <span id="stat-fake">0</span>
+        <p id="stat-fake-label">Fake News</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p id="footer-copy">© 2026 NewsGuard AI. Built for secure global verification.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
